@@ -1,13 +1,20 @@
 
-![Snapchat-634142628__01__01-02-01](https://user-images.githubusercontent.com/120314525/206976734-123ec843-230a-49c0-8c49-a8ad6030c7a4.jpeg)
+![IMG_3878](https://user-images.githubusercontent.com/120314525/207074759-405b0854-c9da-4d96-a89f-656e4a06a3f8.JPG)
 
-|1.|Name|Sagar V Banahatti|
-|--|----|-----------------|
-|2.|DOB|11/09/2003|
-|3.|Age|19 years|
-|4.|Mobile No.|9740880635|
-|5.|Gmail ID.|sagarbanahatti11@gmail.com|
-|6.|Blood Group|AB+|
-|7.|Branch| Computer Science|
-|8.|Adress|Vinayak Smruti Apartment, Bld No.04, R.No.10, Station Road, Ugar Khurd, 591316.|
+
+# Name : Sagar V Banahatti
+
+## DOB : 11/09/2003
+
+## Mobile No : 9740880635
+## Gmail ID : sagarbanahatti11@gmail.com
+
+## Branch : Computer Science
+## Adress : Vinayak Smruti Apartment, Bld No.04, R.No.10, Station Road, Ugar Khurd, 591316.
+## Hobbies : Drawing, Plaing Cricket,Video games, watching TV, Reading Books etc.
+
+|SL|Education|Institution|Percentage|
+|--|---------|-----------|----------|
+|1.|SSLC| Shri Hari Vidyalaya, Ugar KH|97.76%|
+|2.|PUC|JA Comp PU College, Athani|94.50%|
            
