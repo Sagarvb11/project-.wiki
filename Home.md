@@ -1,5 +1,4 @@
-
-![IMG_3878](https://user-images.githubusercontent.com/120314525/207074759-405b0854-c9da-4d96-a89f-656e4a06a3f8.JPG)
+<img src = "https://user-images.githubusercontent.com/120314525/207074759-405b0854-c9da-4d96-a89f-656e4a06a3f8.JPG" width ="509">
 
 
 # Name : Sagar V Banahatti
